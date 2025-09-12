@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Putu Aldi R.P.Y.</title>
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0d1117;
+            background-image: radial-gradient(circle, rgba(29, 39, 56, 0.8) 0%, rgba(13, 17, 23, 1) 100%);
+        }
+    </style>
+</head>
+<body class="text-gray-200 antialiased">
+
+    <header class="bg-black bg-opacity-30 backdrop-blur-lg fixed w-full z-10 top-0">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-600">
+                Aldi Rama
+            </a>
+            <ul class="flex space-x-6 text-sm">
+                <li><a href="#about" class="hover:text-purple-400 transition-colors duration-300">Tentang</a></li>
+                <li><a href="#projects" class="hover:text-purple-400 transition-colors duration-300">Proyek</a></li>
+                <li><a href="#contact" class="hover:text-purple-400 transition-colors duration-300">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="h-screen flex items-center justify-center text-center p-4 relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="h-full w-full bg-[url('https://source.unsplash.com/random/1920x1080?galaxy,stars')] bg-cover bg-center opacity-20"></div>
+            <div class="absolute inset-0 bg-black opacity-40"></div>
+        </div>
+        <div class="relative z-10 max-w-2xl">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-600 animate-pulse-slow">
+                Halo, saya Aldi Rama
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-400 mb-8">
+                Mahasiswa UNDIKSHA, bersemangat dalam dunia pemrograman.
+            </p>
+            <a href="#about" class="inline-block px-8 py-3 font-semibold text-white rounded-full transition-all duration-300 transform hover:scale-105 bg-gradient-to-r from-purple-600 to-indigo-600 shadow-lg">
+                Kenali Saya
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-4 relative z-10">
+        <div class="container mx-auto max-w-4xl bg-gray-900 bg-opacity-50 backdrop-blur-md p-8 rounded-xl shadow-lg border border-gray-700">
+            <h2 class="text-3xl font-bold text-center mb-10 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">Tentang Saya</h2>
+            <div class="flex flex-col md:flex-row items-center md:space-x-10">
+                <div class="md:w-1/3 mb-6 md:mb-0">
+                    </div>
+                <div class="md:w-2/3 text-lg space-y-4">
+                    <p>
+                        Halo! Nama saya Putu Aldi Rama Pradika Yasa, seorang mahasiswa aktif berusia 20 tahun dari Universitas Pendidikan Ganesha (UNDIKSHA).
+                    </p>
+                    <p>
+                        Saya berasal dari Desa Kalibukbuk, Kecamatan Buleleng, Kota Singaraja. Di luar kesibukan kuliah, hobi saya adalah membaca dan mencoba mempelajari programming. Saya memiliki ketertarikan yang besar untuk terus mengembangkan diri dalam bidang ini.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-4 text-center relative z-10">
+        <h2 class="text-3xl font-bold mb-10 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">Proyek GitHub Saya</h2>
+        <div id="github-projects" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            </div>
+        <p id="loading-message" class="mt-4 text-gray-400">Memuat proyek dari GitHub...</p>
+        <p id="error-message" class="hidden mt-4 text-red-400">Gagal memuat proyek. Pastikan username GitHub benar.</p>
+    </section>
+
+    <section id="social-media" class="py-24 px-4 text-center">
+        <h2 class="text-3xl font-bold mb-10 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">Temukan Saya di</h2>
+        <div class="flex justify-center space-x-6">
+            <a href="https://www.instagram.com/aldirama._" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors duration-300 transform hover:scale-110">
+                <i class="fab fa-instagram text-4xl"></i>
+            </a>
+            <a href="https://www.facebook.com/Aldi Rama" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors duration-300 transform hover:scale-110">
+                <i class="fab fa-facebook-f text-4xl"></i>
+            </a>
+            <a href="https://github.com/AldiRama110504" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors duration-300 transform hover:scale-110">
+                <i class="fab fa-github text-4xl"></i>
+            </a>
+            <a href="https://wa.me/6281558862877" target="_blank" class="text-gray-400 hover:text-purple-400 transition-colors duration-300 transform hover:scale-110">
+                <i class="fab fa-whatsapp text-4xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-black bg-opacity-30 backdrop-blur-lg text-gray-500 text-center p-4">
+        <p>&copy; 2025 Putu Aldi R.P.Y. | Dibuat dengan Tailwind CSS</p>
+    </footer>
+
+    <script>
+        const githubUsername = 'AldiRama110504'; // Ganti ini dengan username GitHub Anda
+        const projectsContainer = document.getElementById('github-projects');
+        const loadingMessage = document.getElementById('loading-message');
+        const errorMessage = document.getElementById('error-message');
+
+        fetch(`https://api.github.com/users/${githubUsername}/repos?sort=updated&per_page=6`)
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Username GitHub tidak ditemukan.');
+                }
+                return response.json();
+            })
+            .then(data => {
+                loadingMessage.style.display = 'none';
+                if (data.length === 0) {
+                    projectsContainer.innerHTML = '<p class="text-gray-400">Tidak ada proyek yang ditemukan.</p>';
+                    return;
+                }
+                
+                data.forEach(project => {
+                    const projectCard = document.createElement('div');
+                    projectCard.classList.add('bg-gray-800', 'bg-opacity-50', 'backdrop-blur-md', 'p-6', 'rounded-lg', 'shadow-lg', 'border', 'border-gray-700', 'text-left', 'transform', 'transition-transform', 'duration-300', 'hover:scale-105');
+
+                    projectCard.innerHTML = `
+                        <h3 class="text-xl font-bold mb-2 text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-600">${project.name}</h3>
+                        <p class="text-sm text-gray-400 mb-4">${project.description || 'Tidak ada deskripsi.'}</p>
+                        <div class="flex items-center space-x-4 text-gray-500 mb-4">
+                            ${project.language ? `<span class="flex items-center space-x-1"><i class="fas fa-code"></i> <span>${project.language}</span></span>` : ''}
+                            <span class="flex items-center space-x-1"><i class="fas fa-star"></i> <span>${project.stargazers_count}</span></span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-eye"></i> <span>${project.watchers_count}</span></span>
+                        </div>
+                        <a href="${project.html_url}" target="_blank" class="inline-block text-blue-400 hover:text-blue-200 transition-colors duration-300">
+                            Lihat di GitHub &rarr;
+                        </a>
+                    `;
+                    projectsContainer.appendChild(projectCard);
+                });
+            })
+            .catch(error => {
+                loadingMessage.style.display = 'none';
+                errorMessage.style.display = 'block';
+                console.error('Error fetching GitHub repos:', error);
+            });
+    </script>
+
+</body>
+</html>
